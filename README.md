@@ -27,6 +27,15 @@ Install the required libraries:
 pip install aiohttp aiofiles requests pygithub
 ```
 
+### Quick Start
+Ensure you are inside your Supabase `docker` directory (where `docker-compose.yml` is located), then run:
+
+```bash
+pip install aiohttp aiofiles requests pygithub && \
+curl -o supabase_upgrader.py https://raw.githubusercontent.com/awdrgyj8/supabase-self-host-upgrade-script/refs/heads/main/supabase_upgrader.py
+python3 supabase_upgrader.py
+```
+
 ## Installation & Usage
 
 1. **Download the script**: Save `supabase_upgrader.py` into your Supabase `docker` directory (this must be the same directory where your `docker-compose.yml` resides).
