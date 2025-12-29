@@ -1,0 +1,1 @@
+# supabase-self-host-upgrade-script
