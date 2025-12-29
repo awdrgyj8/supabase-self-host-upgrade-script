@@ -78,4 +78,4 @@ It means your local `.env` file is missing new configurations required by the la
 
 ## License
 
-This project is licensed under the [MIT License](https://www.google.com/search?q=LICENSE).
+This project is licensed under the [MIT License](LICENSE).
